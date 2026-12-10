@@ -6,3 +6,4 @@ jobs:
         steps:
             - uses: actions/checkout@v6
             - run: cat hello.txt
+            - run: chmod +x ./scripts/test.sh && ./scripts/test.sh
