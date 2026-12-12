@@ -5,6 +5,9 @@ from aws_cdk import (
 )
 from constructs import Construct
 
+def fronted_stack(self):
+    pass
+
 class InfrastructureStack(Stack):
 
     def __init__(self, scope: Construct, construct_id: str, **kwargs) -> None:
