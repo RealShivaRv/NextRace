@@ -5,3 +5,6 @@ source infrastructure/.venv/bin/activate # On Windows, run `.\venv\Scripts\activ
 
 echo "Install python packages required for aws infra setup"
 python3 -m pip install -r infrastructure/requirements.txt
+
+
+echo "AWS REGION:- $CDK_DEFAULT_REGION"
