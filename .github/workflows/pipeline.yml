@@ -7,3 +7,4 @@ jobs:
             - uses: actions/checkout@v6
             - run: cat hello.txt
             - run: chmod +x ./scripts/test.sh && ./scripts/test.sh
+            - run: chmod +x ./scripts/build_infra.sh && ./scripts/build_infra.sh
